@@ -1,0 +1,41 @@
+@font-face {
+    font-family: Naitik;
+    src: url(./Bloody\ Terror\ TTF\ Personal.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+ height: 100%;
+width: 100%;
+}
+#box1 {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    background-image: url(./practise\ in\ on\ the\ way.avif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;    
+}
+h1{
+    font-family: Naitik;
+    color: red;
+    text-align: center;
+    padding-top: 12%;
+    font-size: 50px;
+}
+button{
+    font-family: Naitik;
+    margin-left: 55%;
+    margin-top: 19%;
+    padding: 10px 20px;
+    font-size: 20px;
+    border: darkgreen solid 3px;
+    border-radius: 20px;
+    background-color: darkmagenta;
+}
